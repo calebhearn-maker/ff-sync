@@ -1,0 +1,91 @@
+{
+    "season":  2026,
+    "format":  "ffsync/1",
+    "current":  {
+                    "theleague":  14,
+                    "southofphilly":  14
+                },
+    "files":  {
+                  "wk02.bin":  {
+                                   "created":  "2026-09-28T22:15:53Z",
+                                   "sha256":  "ffe2fdc6b9a71e18c68393f88a7d6b4763cfa8ccc290df4ef7b6b0a8efecedce",
+                                   "bytes":  3100164
+                               },
+                  "wk13.bin":  {
+                                   "created":  "2026-12-12T13:51:20Z",
+                                   "sha256":  "859855ceacb0d7b424ca7740cd64e3187e5cc1bd5f892dee37794ac8c8319c86",
+                                   "bytes":  5333780
+                               },
+                  "wk03.bin":  {
+                                   "created":  "2026-10-05T22:15:43Z",
+                                   "sha256":  "b5358029bcd13d0e229fb774df3afc6598c3ac91fec93ff32045cfe5e24da76b",
+                                   "bytes":  3365556
+                               },
+                  "out.bin":  {
+                                  "created":  "2026-12-12T13:51:20Z",
+                                  "sha256":  "315d7aa8bff20d05ce864cd38072c5d9973b8e0ec9c07589816d922e2e90bfb9",
+                                  "bytes":  97268
+                              },
+                  "wk08.bin":  {
+                                   "created":  "2026-11-09T23:16:02Z",
+                                   "sha256":  "e9c8f4f046caaf8f597e6773822ac0e450568a0c5c94ba0e78b5bcc1a385cb6e",
+                                   "bytes":  4362180
+                               },
+                  "wk01.bin":  {
+                                   "created":  "2026-09-22T23:24:41Z",
+                                   "sha256":  "d9b81124820972bf95d359761d1505577b963eaa735672b620fa2e146a407928",
+                                   "bytes":  2927460
+                               },
+                  "wk10.bin":  {
+                                   "created":  "2026-11-23T23:16:16Z",
+                                   "sha256":  "cb2adc108de5e017d81662fa6ab17e5f074261788225947ba0234bbb245df33b",
+                                   "bytes":  4753380
+                               },
+                  "wk06.bin":  {
+                                   "created":  "2026-10-26T22:16:23Z",
+                                   "sha256":  "59ef55a899dcbef4fd8e101bfdb32f32761454b2021c9e35ca61ec338653db42",
+                                   "bytes":  3987396
+                               },
+                  "wk12.bin":  {
+                                   "created":  "2026-12-07T23:18:15Z",
+                                   "sha256":  "42657aa746d239b0a3d621f1d520811c3f8865fe09914580c956bb13c0f904d8",
+                                   "bytes":  5208916
+                               },
+                  "out.json":  {
+                                   "created":  "2026-12-12T13:51:20Z",
+                                   "sha256":  "b5fb5a9d0f092f9d6f19f2817e55714233ff0f9e4e0e5110b9aaac162e908387",
+                                   "bytes":  129836
+                               },
+                  "wk05.bin":  {
+                                   "created":  "2026-10-19T22:15:57Z",
+                                   "sha256":  "15492bd28b962d8f2e30371f20c9cd198952e80ee94fb7c079a48c14f9de62ca",
+                                   "bytes":  3806404
+                               },
+                  "snap.bin":  {
+                                   "created":  "2026-12-12T13:51:20Z",
+                                   "sha256":  "d512444564a5510a5f8678cb90cca906bbd34f05c11f7bb4fba399f720ea5024",
+                                   "bytes":  5731092
+                               },
+                  "wk04.bin":  {
+                                   "created":  "2026-10-12T22:15:51Z",
+                                   "sha256":  "2680d403de35f5d8fad6a03c301d12bd234c93405c4a6d3c68dc5fa50dd6dab9",
+                                   "bytes":  3611428
+                               },
+                  "wk07.bin":  {
+                                   "created":  "2026-11-02T23:15:59Z",
+                                   "sha256":  "013fd1136681f7b6353fc57981be0091d745485046ae8a48f3cbac833e7a5645",
+                                   "bytes":  4160564
+                               },
+                  "wk09.bin":  {
+                                   "created":  "2026-11-16T23:17:25Z",
+                                   "sha256":  "caa3473d6239d4797857cbe9d8777e76b8b62fa84bdc19c3d0437bb433b9d5d7",
+                                   "bytes":  4573396
+                               },
+                  "wk11.bin":  {
+                                   "created":  "2026-11-30T23:16:22Z",
+                                   "sha256":  "f7d27406094127144dcefe7a8a187a307ec835b45ef6d4af67859c448857a59c",
+                                   "bytes":  4943844
+                               }
+              },
+    "updated":  "2026-12-12T13:51:20Z"
+}
